@@ -46,9 +46,9 @@ Logistic Regression, Decision Tree and Random Forest (scikit-learn), with class 
 ## Repository structure
 
 ```
-├── lead_conversion.py            # full pipeline: preprocessing, EDA, training, evaluation, prediction
-├── Unified_Leads.csv             # dataset
-├── lead_conversion_model.joblib          
+├── lead_conversion.py            
+├── Unified_Leads.csv            
+├── Lead_conversion.pptx          
 ├── eda_conversion_rates.png
 ├── model_evaluation.png
 └── README.md
